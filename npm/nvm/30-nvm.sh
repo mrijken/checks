@@ -1,5 +1,6 @@
 # NVM (see https://github.com/creationix/nvm)
-if [ -d "$HOME/.nvm" ]; then
-    [ -s "$HOME/.nvm/nvm.sh" ] && source "$HOME/.nvm/nvm.sh"
-    [ -s "$HOME/.nvm/bash_completion" ] && source "$HOME/.nvm/bash_completion"
+export NVM_DIR="$HOME/.nvm"
+if [ -d "/home/linuxbrew/.linuxbrew/opt/nvm" ]; then
+    [ -s "/home/linuxbrew/.linuxbrew/opt/nvm/nvm.sh" ] && source "/home/linuxbrew/.linuxbrew/opt/nvm/nvm.sh"
+    [ -s "/home/linuxbrew/.linuxbrew/opt/nvm/bash_completion" ] && source "/home/linuxbrew/.linuxbrew/opt/nvm/bash_completion"
 fi
