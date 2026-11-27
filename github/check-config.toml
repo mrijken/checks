@@ -1,15 +1,7 @@
 [[package_present]]
-version = "2.105.0"
-version_command = "hash -r 2>/dev/null; command -v gh >/dev/null && gh --version; true"
-type = "custom"
+type = "brew"
 package = "gh"
-install_command = "gah install cli/cli --unattended"
-uninstall_command = "rm ~/.local/bin/gh"
 
 [[package_present]]
-version = "1.32.0"
-version_command = "hash -r 2>/dev/null; command -v zizmor >/dev/null && zizmor --version; true"
-type = "custom"
+type = "brew"
 package = "zizmor"
-install_command = "gah install zizmorcore/zizmor --unattended"
-uninstall_command = "rm ~/.local/bin/zizmor"
