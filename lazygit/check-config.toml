@@ -8,17 +8,9 @@ key.git.paging.pager = """delta --dark --paging=never --line-numbers --hyperlink
 key.services.'asnbank.ghe.com' = "github:asnbank.ghe.com"
 
 [[package_present]]
-version = "0.58.0"
-version_command = "hash -r 2>/dev/null; command -v delta >/dev/null && delta --version; true"
-type = "custom"
+type = "brew"
 package = "delta"
-install_command = "gah install dandavison/delta --unattended"
-uninstall_command = "rm ~/.local/bin/delta"
 
 [[package_present]]
-version = "0.58.0"
-version_command = "hash -r 2>/dev/null; command -v lazygit >/dev/null && lazygit --version; true"
-type = "custom"
+type = "brew"
 package = "lazygit"
-install_command = "gah install jesseduffield/lazygit --unattended"
-uninstall_command = "rm ~/.local/bin/lazygit"
