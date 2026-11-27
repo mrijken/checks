@@ -1,6 +1,7 @@
 [[key_value_present]]
 file = "~/.config/lazygit/config.yml"
 key.gui.authorColors.'*' = "#b4befe"
+key.gui.nerdFontsVersion = "3"
 
 [key_value_present.key.gui.theme]
 activeBorderColor = ["#f5e0dc", "bold"]

@@ -6,7 +6,6 @@
 return {
 	"AstroNvim/astrocommunity",
 	{ import = "astrocommunity.colorscheme.catppuccin" },
-	{ import = "astrocommunity.completion.codeium-vim" },
 	{ import = "astrocommunity.docker.lazydocker" },
 	{ import = "astrocommunity.editing-support.auto-save-nvim" },
 	{ import = "astrocommunity.editing-support.nvim-treesitter-context" },

@@ -111,7 +111,6 @@ indent = 2
 # TODO: move to separate configs
 [[entry_present]]
 entry.extras = [
-    "lazyvim.plugins.extras.ai.codeium",
     "lazyvim.plugins.extras.lang.angular",
     "lazyvim.plugins.extras.lang.docker",
     "lazyvim.plugins.extras.lang.helm",
