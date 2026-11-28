@@ -7,6 +7,11 @@ export PS1_PARTS="time user_host venv cwd git_branch git_status prompt_sign retc
 
 # TODO: use theming
 
+# Automatically reset terminal mouse tracking modes before every prompt
+reset_mouse_tracking() {
+    printf '\e[?1000l\e[?1002l\e[?1003l\e[?1006l'
+}
+
 function ps1_powerline {
     RETCODE=$? # save return code
     NUM_JOBS=$(jobs -rp | wc -l)
@@ -118,7 +123,7 @@ function ps1_powerline {
         SHOW_ARROW="true"
     done
 
-    PS1_PROMPT="$PS1_PROMPT\[$(tput setab $normal_bg)\]\[$(tput setaf $normal_fg)\] "
+    PS1_PROMPT="reset_mouse_tracking$PS1_PROMPT\[$(tput setab $normal_bg)\]\[$(tput setaf $normal_fg)\] "
     PS1="$PS1_PROMPT"
 }
 
