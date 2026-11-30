@@ -119,6 +119,10 @@ function ps1_powerline {
     done
 
     PS1_PROMPT="$PS1_PROMPT\[$(tput setab $normal_bg)\]\[$(tput setaf $normal_fg)\] "
+    # Automatically reset terminal mouse tracking modes before every prompt
+    PS1_PROMPT="$PS1_PROMPT\[\e[?1000l\e[?1002l\e[?1003l\e[?1006l\]"
+    # reset CSI mode, where ie ctrl-r is not recveived correctly
+    PS1_PROMPT="$PS1_PROMPT\e[<u"
     PS1="$PS1_PROMPT"
 }
 
