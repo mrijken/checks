@@ -1,6 +1,6 @@
--- if true then
--- return {}
--- end -- WARN: REMOVE THIS LINE TO ACTIVATE THIS FILE
+if true then
+	return {}
+end -- WARN: REMOVE THIS LINE TO ACTIVATE THIS FILE
 
 -- AstroLSP allows you to customize the features in AstroNvim's LSP configuration engine
 -- Configuration documentation can be found with `:h astrolsp`
@@ -31,6 +31,7 @@ return {
 				},
 			},
 			disabled = { -- disable formatting capabilities for the listed language servers
+
 				-- disable lua_ls formatting capability if you want to use StyLua to format your lua code
 				-- "lua_ls",
 			},
@@ -43,15 +44,13 @@ return {
 		servers = {
 			-- "pyright"
 		},
+
 		-- customize language server configuration passed to `vim.lsp.config`
 		-- client specific configuration can also go in `lsp/` in your configuration root (see `:h lsp-config`)
 		config = {
-			pyrefly = {
-				diagnosticMode = "workspace",
-			},
-
 			-- ["*"] = { capabilities = {} }, -- modify default LSP client settings such as capabilities
 		},
+
 		-- customize how language servers are attached
 		handlers = {
 			-- a function with the key `*` modifies the default handler, functions takes the server name as the parameter
@@ -78,7 +77,7 @@ return {
 					desc = "Refresh codelens (buffer)",
 					callback = function(args)
 						if require("astrolsp").config.features.codelens then
-							vim.lsp.codelens.refresh({ bufnr = args.buf })
+							vim.lsp.codelens.enable(true, { bufnr = args.buf })
 						end
 					end,
 				},
@@ -99,9 +98,10 @@ return {
 					function()
 						require("astrolsp.toggles").buffer_semantic_tokens()
 					end,
+
 					desc = "Toggle LSP semantic highlight (buffer)",
 					cond = function(client)
-						return client.supports_method("textDocument/semanticTokens/full")
+						return client:supports_method("textDocument/semanticTokens/full")
 							and vim.lsp.semantic_tokens ~= nil
 					end,
 				},
