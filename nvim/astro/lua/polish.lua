@@ -4,6 +4,9 @@
 
 -- WSL Clipboard support
 local is_wsl = vim.fn.has("wsl") == 1
+-- temp disable is_wsl
+-- TODO: remove wsl part when it is not needed
+is_wsl = false
 if is_wsl then
 	-- This is NeoVim's recommended way to solve clipboard sharing if you use WSL
 	-- See: https://github.com/neovim/neovim/wiki/FAQ#how-to-use-the-windows-clipboard-from-wsl
@@ -56,3 +59,7 @@ vim.cmd([[
 
 -- add zizmor lsp
 vim.lsp.enable("zizmor")
+
+-- zellij shows the terminal title as tab name: use "nvim: <cwd basename>"
+vim.o.title = true
+vim.o.titlestring = "nvim: %{fnamemodify(getcwd(),':t')}"
