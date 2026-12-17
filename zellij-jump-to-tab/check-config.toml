@@ -1,0 +1,7 @@
+# jump-to-tab: popup fuzzy finder over the zellij tabs
+# https://github.com/sunng87/zellij-jump-to-tab
+# the Alt t keybind lives in checks/zellij/config.kdl, which is copied as a whole
+
+[[file_copied]]
+source = "https://github.com/sunng87/zellij-jump-to-tab/releases/latest/download/jump_to_tab.wasm"
+destination = "~/.config/zellij/plugins/jump_to_tab.wasm"

@@ -16,6 +16,7 @@ keybinds clear-defaults=true {
         bind "Alt right" { GoToNextTab; }
         bind "Alt q" { Quit; }
         bind "Alt d" { Detach; }
+        bind "Alt t" { LaunchOrFocusPlugin "file:/home/mrijken/.config/zellij/plugins/jump_to_tab.wasm" { floating true; move_to_focused_tab true; }; }
     }
     pane {
         bind "left" { MoveFocus "left"; }
@@ -171,6 +172,7 @@ keybinds clear-defaults=true {
         bind "Alt o" { MoveTab "right"; }
         bind "Alt p" { TogglePaneInGroup; }
         bind "Alt Shift p" { ToggleGroupMarking; }
+        bind "Alt t" { LaunchOrFocusPlugin "file:/home/mrijken/.config/zellij/plugins/jump_to_tab.wasm" { floating true; move_to_focused_tab true; }; }
         bind "Ctrl q" { Quit; }
     }
     shared_except "locked" "move" {
